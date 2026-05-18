@@ -1,0 +1,1967 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7c7e49741a0b23e9f53a10f2675d4f57 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7c7e49741a0b23e9f53a10f2675d4f57" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7c7e49741a0b23e9f53a10f2675d4f57 = L.map(
+                "map_7c7e49741a0b23e9f53a10f2675d4f57",
+                {
+                    center: [-5.5, -56.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 5,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_04bf3f3f03fab690158c2d3183599027 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_7c7e49741a0b23e9f53a10f2675d4f57);
+        
+    
+            var marker_cluster_c62c8b26fd3908f7fce54d3673ac359a = L.markerClusterGroup(
+                {}
+            );
+            map_7c7e49741a0b23e9f53a10f2675d4f57.addLayer(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+            var circle_marker_bc8f648f322bf4b811fc0ebd4d9bab96 = L.circleMarker(
+                [-0.058, -51.181],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_4fba8cf4f1b745f5d0b5770674376bc5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5507d393354c7998526922b2660fc478 = $(`<div id="html_5507d393354c7998526922b2660fc478" style="width: 100.0%; height: 100.0%;">         <b>SANTANA - AP</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 4442.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_4fba8cf4f1b745f5d0b5770674376bc5.setContent(html_5507d393354c7998526922b2660fc478);
+        
+
+        circle_marker_bc8f648f322bf4b811fc0ebd4d9bab96.bindPopup(popup_4fba8cf4f1b745f5d0b5770674376bc5)
+        ;
+
+        
+    
+    
+            circle_marker_bc8f648f322bf4b811fc0ebd4d9bab96.bindTooltip(
+                `<div>
+                     SANTANA - AP
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_dc53bb88cc7ff7cf71cf4f9ad1c77813 = L.circleMarker(
+                [-3.262, -44.619],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_aa25a4d40f73ebc79b2cec41d9ae74f0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9298fcee76550e373c7b1f7f73b1daf3 = $(`<div id="html_9298fcee76550e373c7b1f7f73b1daf3" style="width: 100.0%; height: 100.0%;">         <b>ANAJATUBA - MA</b><br>         Rio: Rio Mearim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 5412.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_aa25a4d40f73ebc79b2cec41d9ae74f0.setContent(html_9298fcee76550e373c7b1f7f73b1daf3);
+        
+
+        circle_marker_dc53bb88cc7ff7cf71cf4f9ad1c77813.bindPopup(popup_aa25a4d40f73ebc79b2cec41d9ae74f0)
+        ;
+
+        
+    
+    
+            circle_marker_dc53bb88cc7ff7cf71cf4f9ad1c77813.bindTooltip(
+                `<div>
+                     ANAJATUBA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e9b5502509121ea6f1867fbf6cb426a5 = L.circleMarker(
+                [-4.225, -44.783],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_85e8a624ebb8d661d66e8914bc2a2d67 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1dc2194e5acdd05e533824469c77653d = $(`<div id="html_1dc2194e5acdd05e533824469c77653d" style="width: 100.0%; height: 100.0%;">         <b>BACABAL - MA</b><br>         Rio: Rio Mearim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 5211.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_85e8a624ebb8d661d66e8914bc2a2d67.setContent(html_1dc2194e5acdd05e533824469c77653d);
+        
+
+        circle_marker_e9b5502509121ea6f1867fbf6cb426a5.bindPopup(popup_85e8a624ebb8d661d66e8914bc2a2d67)
+        ;
+
+        
+    
+    
+            circle_marker_e9b5502509121ea6f1867fbf6cb426a5.bindTooltip(
+                `<div>
+                     BACABAL - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_6eda52d272dfb3cfa4050e9d7bb35988 = L.circleMarker(
+                [-3.541, -45.606],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_c414e602c02c7a5bbd10ea88e5703ea3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_464c14b9ee7145c45f4e9c6ffc96f713 = $(`<div id="html_464c14b9ee7145c45f4e9c6ffc96f713" style="width: 100.0%; height: 100.0%;">         <b>BOM JARDIM - MA</b><br>         Rio: Rio Pindaré<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 4574.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_c414e602c02c7a5bbd10ea88e5703ea3.setContent(html_464c14b9ee7145c45f4e9c6ffc96f713);
+        
+
+        circle_marker_6eda52d272dfb3cfa4050e9d7bb35988.bindPopup(popup_c414e602c02c7a5bbd10ea88e5703ea3)
+        ;
+
+        
+    
+    
+            circle_marker_6eda52d272dfb3cfa4050e9d7bb35988.bindTooltip(
+                `<div>
+                     BOM JARDIM - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_c3cc171ad0a36de629d8740f513e108b = L.circleMarker(
+                [-3.327, -45.014],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_3cd9bd8d5ac63ff9d12149498de08d7b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3248058cbbab6ac0c769dea8166f4d3f = $(`<div id="html_3248058cbbab6ac0c769dea8166f4d3f" style="width: 100.0%; height: 100.0%;">         <b>CAJARI - MA</b><br>         Rio: Rio Pindaré / Lagos da Baixada Maranhense<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 3843.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_3cd9bd8d5ac63ff9d12149498de08d7b.setContent(html_3248058cbbab6ac0c769dea8166f4d3f);
+        
+
+        circle_marker_c3cc171ad0a36de629d8740f513e108b.bindPopup(popup_3cd9bd8d5ac63ff9d12149498de08d7b)
+        ;
+
+        
+    
+    
+            circle_marker_c3cc171ad0a36de629d8740f513e108b.bindTooltip(
+                `<div>
+                     CAJARI - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5ade3ac17520667c2b3acc5aeaa5cf84 = L.circleMarker(
+                [-3.1, -45.033],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_42904aa773372b5af74aaf6226124604 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9209f8bce0c1e055773db68f2bc0a924 = $(`<div id="html_9209f8bce0c1e055773db68f2bc0a924" style="width: 100.0%; height: 100.0%;">         <b>MATINHA - MA</b><br>         Rio: Lagos da Baixada Maranhense / Sistema Pindaré-Mearim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 5427.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_42904aa773372b5af74aaf6226124604.setContent(html_9209f8bce0c1e055773db68f2bc0a924);
+        
+
+        circle_marker_5ade3ac17520667c2b3acc5aeaa5cf84.bindPopup(popup_42904aa773372b5af74aaf6226124604)
+        ;
+
+        
+    
+    
+            circle_marker_5ade3ac17520667c2b3acc5aeaa5cf84.bindTooltip(
+                `<div>
+                     MATINHA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_30ac9826817a84937113a38656c38e6e = L.circleMarker(
+                [-2.842, -45.695],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_6242007ad05909c8dec15c94a74738a7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_69cd8abb9e4b70f83a6dd7af7c72e0fd = $(`<div id="html_69cd8abb9e4b70f83a6dd7af7c72e0fd" style="width: 100.0%; height: 100.0%;">         <b>NOVA OLINDA DO MARANHAO - MA</b><br>         Rio: Rio Turiaçu<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 4168.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_6242007ad05909c8dec15c94a74738a7.setContent(html_69cd8abb9e4b70f83a6dd7af7c72e0fd);
+        
+
+        circle_marker_30ac9826817a84937113a38656c38e6e.bindPopup(popup_6242007ad05909c8dec15c94a74738a7)
+        ;
+
+        
+    
+    
+            circle_marker_30ac9826817a84937113a38656c38e6e.bindTooltip(
+                `<div>
+                     NOVA OLINDA DO MARANHAO - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_9226697d5c3fda79ebf0700437231815 = L.circleMarker(
+                [-3.609, -45.343],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_8d642348918305b2390d967981951d6b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a2b7e208039ab8e8a477fb6778d4f8a8 = $(`<div id="html_a2b7e208039ab8e8a477fb6778d4f8a8" style="width: 100.0%; height: 100.0%;">         <b>PINDARE-MIRIM - MA</b><br>         Rio: Rio Pindaré<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 4017.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_8d642348918305b2390d967981951d6b.setContent(html_a2b7e208039ab8e8a477fb6778d4f8a8);
+        
+
+        circle_marker_9226697d5c3fda79ebf0700437231815.bindPopup(popup_8d642348918305b2390d967981951d6b)
+        ;
+
+        
+    
+    
+            circle_marker_9226697d5c3fda79ebf0700437231815.bindTooltip(
+                `<div>
+                     PINDARE-MIRIM - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_94e553175c1a167ddc8fb14371fe9247 = L.circleMarker(
+                [-2.522, -45.083],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_2ff3ac5b61ee8c71a580a9f1fb3d54c7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_04f3456cc83310cf41d4137a68adcafe = $(`<div id="html_04f3456cc83310cf41d4137a68adcafe" style="width: 100.0%; height: 100.0%;">         <b>PINHEIRO - MA</b><br>         Rio: Baixada Maranhense / Sistema Pericumã<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 7581.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_2ff3ac5b61ee8c71a580a9f1fb3d54c7.setContent(html_04f3456cc83310cf41d4137a68adcafe);
+        
+
+        circle_marker_94e553175c1a167ddc8fb14371fe9247.bindPopup(popup_2ff3ac5b61ee8c71a580a9f1fb3d54c7)
+        ;
+
+        
+    
+    
+            circle_marker_94e553175c1a167ddc8fb14371fe9247.bindTooltip(
+                `<div>
+                     PINHEIRO - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_22c4d93a9b84c22ceb6e27ecac11d3f0 = L.circleMarker(
+                [-3.893, -45.169],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_598f95d05084e527b332a303efde7e61 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3319416e64b07d4f9e30d605327e1ec8 = $(`<div id="html_3319416e64b07d4f9e30d605327e1ec8" style="width: 100.0%; height: 100.0%;">         <b>PIO XII - MA</b><br>         Rio: Rio Mearim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 5681.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_598f95d05084e527b332a303efde7e61.setContent(html_3319416e64b07d4f9e30d605327e1ec8);
+        
+
+        circle_marker_22c4d93a9b84c22ceb6e27ecac11d3f0.bindPopup(popup_598f95d05084e527b332a303efde7e61)
+        ;
+
+        
+    
+    
+            circle_marker_22c4d93a9b84c22ceb6e27ecac11d3f0.bindTooltip(
+                `<div>
+                     PIO XII - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5d5cb808bfd290ea733c00df48ad01e1 = L.circleMarker(
+                [-2.934, -44.253],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_44b339e1bbc8e946668783a711f88196 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fde1a96462ff815a6d649af040b3a024 = $(`<div id="html_fde1a96462ff815a6d649af040b3a024" style="width: 100.0%; height: 100.0%;">         <b>ROSARIO - MA</b><br>         Rio: Rio Itapecuru<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 7149.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_44b339e1bbc8e946668783a711f88196.setContent(html_fde1a96462ff815a6d649af040b3a024);
+        
+
+        circle_marker_5d5cb808bfd290ea733c00df48ad01e1.bindPopup(popup_44b339e1bbc8e946668783a711f88196)
+        ;
+
+        
+    
+    
+            circle_marker_5d5cb808bfd290ea733c00df48ad01e1.bindTooltip(
+                `<div>
+                     ROSARIO - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_e9ed3aa02c4b329ca858abf3d509124d = L.circleMarker(
+                [-2.231, -45.304],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_5c06f431d3fca8904e1149cea25ed307 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_25211a8366ca25e34e002fdc6557f8c9 = $(`<div id="html_25211a8366ca25e34e002fdc6557f8c9" style="width: 100.0%; height: 100.0%;">         <b>SANTA HELENA - MA</b><br>         Rio: Rio Turiaçu / Baixada Maranhense<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 3868.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_5c06f431d3fca8904e1149cea25ed307.setContent(html_25211a8366ca25e34e002fdc6557f8c9);
+        
+
+        circle_marker_e9ed3aa02c4b329ca858abf3d509124d.bindPopup(popup_5c06f431d3fca8904e1149cea25ed307)
+        ;
+
+        
+    
+    
+            circle_marker_e9ed3aa02c4b329ca858abf3d509124d.bindTooltip(
+                `<div>
+                     SANTA HELENA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_712f5b32d4f30f49f462da1f0ba02756 = L.circleMarker(
+                [-2.546, -45.776],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_991012c19fc639318fd3ede78e8ac901 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d42824f07676a4c7ffde00c3d7e3b34b = $(`<div id="html_d42824f07676a4c7ffde00c3d7e3b34b" style="width: 100.0%; height: 100.0%;">         <b>SANTA LUZIA DO PARUA - MA</b><br>         Rio: Rio Turiaçu<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 4570.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_991012c19fc639318fd3ede78e8ac901.setContent(html_d42824f07676a4c7ffde00c3d7e3b34b);
+        
+
+        circle_marker_712f5b32d4f30f49f462da1f0ba02756.bindPopup(popup_991012c19fc639318fd3ede78e8ac901)
+        ;
+
+        
+    
+    
+            circle_marker_712f5b32d4f30f49f462da1f0ba02756.bindTooltip(
+                `<div>
+                     SANTA LUZIA DO PARUA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_7382482ddacd52da50b7fe34e30a4600 = L.circleMarker(
+                [-2.955, -44.806],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_d053fff31841efbefe3e2e2fffa0270e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c764110bdda5d8099ad8098ede1245cd = $(`<div id="html_c764110bdda5d8099ad8098ede1245cd" style="width: 100.0%; height: 100.0%;">         <b>SAO JOAO BATISTA - MA</b><br>         Rio: Baixada Maranhense / Sistema Pindaré-Mearim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 5361.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_d053fff31841efbefe3e2e2fffa0270e.setContent(html_c764110bdda5d8099ad8098ede1245cd);
+        
+
+        circle_marker_7382482ddacd52da50b7fe34e30a4600.bindPopup(popup_d053fff31841efbefe3e2e2fffa0270e)
+        ;
+
+        
+    
+    
+            circle_marker_7382482ddacd52da50b7fe34e30a4600.bindTooltip(
+                `<div>
+                     SAO JOAO BATISTA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_720043f12f07fc84c8a0149ef1770a11 = L.circleMarker(
+                [-2.53, -44.306],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_8867c093e31a3112dba60f69612ff5b8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1f4a98ec9a2058e8dec0d57b3d2ab73a = $(`<div id="html_1f4a98ec9a2058e8dec0d57b3d2ab73a" style="width: 100.0%; height: 100.0%;">         <b>SAO LUIS - MA</b><br>         Rio: Baía de São Marcos / Estuário<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 6394.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_8867c093e31a3112dba60f69612ff5b8.setContent(html_1f4a98ec9a2058e8dec0d57b3d2ab73a);
+        
+
+        circle_marker_720043f12f07fc84c8a0149ef1770a11.bindPopup(popup_8867c093e31a3112dba60f69612ff5b8)
+        ;
+
+        
+    
+    
+            circle_marker_720043f12f07fc84c8a0149ef1770a11.bindTooltip(
+                `<div>
+                     SAO LUIS - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_4e6836887c5c0185d0da31c180c236f2 = L.circleMarker(
+                [-2.761, -42.275],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_d635204df18def944994290be9bd5f09 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_73789ea8e92a371e516e94b3903d601d = $(`<div id="html_73789ea8e92a371e516e94b3903d601d" style="width: 100.0%; height: 100.0%;">         <b>TUTOIA - MA</b><br>         Rio: Delta do Parnaíba<br>         Bacia: Região Hidrográfica do Parnaíba / Atlântico Nordeste Ocidental<br>         Média Benef.: 5259.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_d635204df18def944994290be9bd5f09.setContent(html_73789ea8e92a371e516e94b3903d601d);
+        
+
+        circle_marker_4e6836887c5c0185d0da31c180c236f2.bindPopup(popup_d635204df18def944994290be9bd5f09)
+        ;
+
+        
+    
+    
+            circle_marker_4e6836887c5c0185d0da31c180c236f2.bindTooltip(
+                `<div>
+                     TUTOIA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_4536a3adb179ea4cbbbe983466991ad1 = L.circleMarker(
+                [-3.206, -43.403],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_7e22755d88f1de1ef00b6f67aadb7101 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_02df21906bfa60f3433beff0dd3a558e = $(`<div id="html_02df21906bfa60f3433beff0dd3a558e" style="width: 100.0%; height: 100.0%;">         <b>URBANO SANTOS - MA</b><br>         Rio: Rio Munim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 3983.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_7e22755d88f1de1ef00b6f67aadb7101.setContent(html_02df21906bfa60f3433beff0dd3a558e);
+        
+
+        circle_marker_4536a3adb179ea4cbbbe983466991ad1.bindPopup(popup_7e22755d88f1de1ef00b6f67aadb7101)
+        ;
+
+        
+    
+    
+            circle_marker_4536a3adb179ea4cbbbe983466991ad1.bindTooltip(
+                `<div>
+                     URBANO SANTOS - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ebefe7ef630ae38d9d922af5f447d117 = L.circleMarker(
+                [-3.22, -45.003],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_9ff6abcb8de343bbb2f27f99adac4a25 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9d4df2a05c068a193c2600c73915ec17 = $(`<div id="html_9d4df2a05c068a193c2600c73915ec17" style="width: 100.0%; height: 100.0%;">         <b>VIANA - MA</b><br>         Rio: Lago de Viana / Sistema Pindaré-Mearim<br>         Bacia: Região Hidrográfica Atlântico Nordeste Ocidental<br>         Média Benef.: 8377.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_9ff6abcb8de343bbb2f27f99adac4a25.setContent(html_9d4df2a05c068a193c2600c73915ec17);
+        
+
+        circle_marker_ebefe7ef630ae38d9d922af5f447d117.bindPopup(popup_9ff6abcb8de343bbb2f27f99adac4a25)
+        ;
+
+        
+    
+    
+            circle_marker_ebefe7ef630ae38d9d922af5f447d117.bindTooltip(
+                `<div>
+                     VIANA - MA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_2e9baf4e030b5e6aaf66dd2916677114 = L.circleMarker(
+                [-1.722, -48.878],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_7bc5e0f256e442b4d0cf53174d795107 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ff34b7f21d4043c718f81b7371601a05 = $(`<div id="html_ff34b7f21d4043c718f81b7371601a05" style="width: 100.0%; height: 100.0%;">         <b>ABAETETUBA - PA</b><br>         Rio: Rio Tocantins / Rio Pará<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 12646.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_7bc5e0f256e442b4d0cf53174d795107.setContent(html_ff34b7f21d4043c718f81b7371601a05);
+        
+
+        circle_marker_2e9baf4e030b5e6aaf66dd2916677114.bindPopup(popup_7bc5e0f256e442b4d0cf53174d795107)
+        ;
+
+        
+    
+    
+            circle_marker_2e9baf4e030b5e6aaf66dd2916677114.bindTooltip(
+                `<div>
+                     ABAETETUBA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_a51f8e2717f6679883948c77b6b26072 = L.circleMarker(
+                [-1.899, -50.198],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_342a6f7c58b48836854dda86a1cc5e4b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1385a5463fc8aa0bee5f08e07c12891a = $(`<div id="html_1385a5463fc8aa0bee5f08e07c12891a" style="width: 100.0%; height: 100.0%;">         <b>BAGRE - PA</b><br>         Rio: Rio Bagre / Rio Pará<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 5105.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_342a6f7c58b48836854dda86a1cc5e4b.setContent(html_1385a5463fc8aa0bee5f08e07c12891a);
+        
+
+        circle_marker_a51f8e2717f6679883948c77b6b26072.bindPopup(popup_342a6f7c58b48836854dda86a1cc5e4b)
+        ;
+
+        
+    
+    
+            circle_marker_a51f8e2717f6679883948c77b6b26072.bindTooltip(
+                `<div>
+                     BAGRE - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_c863d1dc7aee13beaf28771b8829dffb = L.circleMarker(
+                [-2.79, -49.671],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_015b327878e549f9e25afa652aa2dc0e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ed5c296e8b40d313d4552ea08917717b = $(`<div id="html_ed5c296e8b40d313d4552ea08917717b" style="width: 100.0%; height: 100.0%;">         <b>BAIAO - PA</b><br>         Rio: Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 11590.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_015b327878e549f9e25afa652aa2dc0e.setContent(html_ed5c296e8b40d313d4552ea08917717b);
+        
+
+        circle_marker_c863d1dc7aee13beaf28771b8829dffb.bindPopup(popup_015b327878e549f9e25afa652aa2dc0e)
+        ;
+
+        
+    
+    
+            circle_marker_c863d1dc7aee13beaf28771b8829dffb.bindTooltip(
+                `<div>
+                     BAIAO - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_698d1f08218f013f8121e164953133e7 = L.circleMarker(
+                [-3.771, -49.573],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_f672d6b02269696040ae52f90bebb805 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_efe81cfa12cebe2fad4a5f91240d5385 = $(`<div id="html_efe81cfa12cebe2fad4a5f91240d5385" style="width: 100.0%; height: 100.0%;">         <b>BREU BRANCO - PA</b><br>         Rio: Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 6319.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_f672d6b02269696040ae52f90bebb805.setContent(html_efe81cfa12cebe2fad4a5f91240d5385);
+        
+
+        circle_marker_698d1f08218f013f8121e164953133e7.bindPopup(popup_f672d6b02269696040ae52f90bebb805)
+        ;
+
+        
+    
+    
+            circle_marker_698d1f08218f013f8121e164953133e7.bindTooltip(
+                `<div>
+                     BREU BRANCO - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_fa6ec566532bed359f2431f9fbc8a020 = L.circleMarker(
+                [-1.681, -50.479],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_c4444fb73c616efb89f4cb6744d9dd4f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9df8081910dba0bd8f34a9443ad0ecb0 = $(`<div id="html_9df8081910dba0bd8f34a9443ad0ecb0" style="width: 100.0%; height: 100.0%;">         <b>BREVES - PA</b><br>         Rio: Rio Parauaú / Estreitos de Breves<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 7742.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_c4444fb73c616efb89f4cb6744d9dd4f.setContent(html_9df8081910dba0bd8f34a9443ad0ecb0);
+        
+
+        circle_marker_fa6ec566532bed359f2431f9fbc8a020.bindPopup(popup_c4444fb73c616efb89f4cb6744d9dd4f)
+        ;
+
+        
+    
+    
+            circle_marker_fa6ec566532bed359f2431f9fbc8a020.bindTooltip(
+                `<div>
+                     BREVES - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_55d2b588625079b9ba3b7f9e61f64165 = L.circleMarker(
+                [-1.012, -48.963],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_ad543a926f3afc00f17f6d3471ba0e26 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_097bf81c9936881fadf7ff77ac427904 = $(`<div id="html_097bf81c9936881fadf7ff77ac427904" style="width: 100.0%; height: 100.0%;">         <b>CACHOEIRA DO ARARI - PA</b><br>         Rio: Rio Arari<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 7151.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_ad543a926f3afc00f17f6d3471ba0e26.setContent(html_097bf81c9936881fadf7ff77ac427904);
+        
+
+        circle_marker_55d2b588625079b9ba3b7f9e61f64165.bindPopup(popup_ad543a926f3afc00f17f6d3471ba0e26)
+        ;
+
+        
+    
+    
+            circle_marker_55d2b588625079b9ba3b7f9e61f64165.bindTooltip(
+                `<div>
+                     CACHOEIRA DO ARARI - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_fd57f7248166de6b4993e071df20e486 = L.circleMarker(
+                [-2.244, -49.496],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_016273e98204ef8bf876fa40f27b18f6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_305b40d2a4e2aab883053ed681eb6320 = $(`<div id="html_305b40d2a4e2aab883053ed681eb6320" style="width: 100.0%; height: 100.0%;">         <b>CAMETA - PA</b><br>         Rio: Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 35139.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_016273e98204ef8bf876fa40f27b18f6.setContent(html_305b40d2a4e2aab883053ed681eb6320);
+        
+
+        circle_marker_fd57f7248166de6b4993e071df20e486.bindPopup(popup_016273e98204ef8bf876fa40f27b18f6)
+        ;
+
+        
+    
+    
+            circle_marker_fd57f7248166de6b4993e071df20e486.bindTooltip(
+                `<div>
+                     CAMETA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ea4da5d11454d443c6c300c7bfc7a9b3 = L.circleMarker(
+                [-0.164, -49.987],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_35e76730d3d930893fa7198e5b18f164 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b005e7786d7178a2a8de47cd629eba4a = $(`<div id="html_b005e7786d7178a2a8de47cd629eba4a" style="width: 100.0%; height: 100.0%;">         <b>CHAVES - PA</b><br>         Rio: Rio Amazonas / Canal Norte<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 4869.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_35e76730d3d930893fa7198e5b18f164.setContent(html_b005e7786d7178a2a8de47cd629eba4a);
+        
+
+        circle_marker_ea4da5d11454d443c6c300c7bfc7a9b3.bindPopup(popup_35e76730d3d930893fa7198e5b18f164)
+        ;
+
+        
+    
+    
+            circle_marker_ea4da5d11454d443c6c300c7bfc7a9b3.bindTooltip(
+                `<div>
+                     CHAVES - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_b64f2803ccd60b6f697a2bced7b1fdd3 = L.circleMarker(
+                [-1.811, -49.795],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_e4c667c8fe384322c36d7859d45a950d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_17d4ea1fd68a4c337a89022a3f67dbc6 = $(`<div id="html_17d4ea1fd68a4c337a89022a3f67dbc6" style="width: 100.0%; height: 100.0%;">         <b>CURRALINHO - PA</b><br>         Rio: Rio Pará<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 9171.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_e4c667c8fe384322c36d7859d45a950d.setContent(html_17d4ea1fd68a4c337a89022a3f67dbc6);
+        
+
+        circle_marker_b64f2803ccd60b6f697a2bced7b1fdd3.bindPopup(popup_e4c667c8fe384322c36d7859d45a950d)
+        ;
+
+        
+    
+    
+            circle_marker_b64f2803ccd60b6f697a2bced7b1fdd3.bindTooltip(
+                `<div>
+                     CURRALINHO - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_03b596e5f24ed28bff259efac4ff467c = L.circleMarker(
+                [-1.975, -48.959],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_7c73ab2a263cd0affb5bc1c0a0575e98 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_59ca15a9c8ca8dec4c4c16836df6daf2 = $(`<div id="html_59ca15a9c8ca8dec4c4c16836df6daf2" style="width: 100.0%; height: 100.0%;">         <b>GURUPA - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Atlântico Norte / Amazônica<br>         Média Benef.: 5122.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_7c73ab2a263cd0affb5bc1c0a0575e98.setContent(html_59ca15a9c8ca8dec4c4c16836df6daf2);
+        
+
+        circle_marker_03b596e5f24ed28bff259efac4ff467c.bindPopup(popup_7c73ab2a263cd0affb5bc1c0a0575e98)
+        ;
+
+        
+    
+    
+            circle_marker_03b596e5f24ed28bff259efac4ff467c.bindTooltip(
+                `<div>
+                     GURUPA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ebd54642de45823bb66b2f1a21375e0e = L.circleMarker(
+                [-1.895, -49.381],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_ccb7daeee09e90bc6a5dc88d276167a9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1c8685c437ee21a09ce1060cd7c13f18 = $(`<div id="html_1c8685c437ee21a09ce1060cd7c13f18" style="width: 100.0%; height: 100.0%;">         <b>IGARAPE-MIRI - PA</b><br>         Rio: Rio Igarapé-Miri<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 7734.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_ccb7daeee09e90bc6a5dc88d276167a9.setContent(html_1c8685c437ee21a09ce1060cd7c13f18);
+        
+
+        circle_marker_ebd54642de45823bb66b2f1a21375e0e.bindPopup(popup_ccb7daeee09e90bc6a5dc88d276167a9)
+        ;
+
+        
+    
+    
+            circle_marker_ebd54642de45823bb66b2f1a21375e0e.bindTooltip(
+                `<div>
+                     IGARAPE-MIRI - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d0ae701549d3be696123da0e04b6cd71 = L.circleMarker(
+                [-2.584, -49.507],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_b711712a5254a315b680f0bc26f29da7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fb268f4e55c6337977ddea4ba52e6560 = $(`<div id="html_fb268f4e55c6337977ddea4ba52e6560" style="width: 100.0%; height: 100.0%;">         <b>LIMOEIRO DO AJURU - PA</b><br>         Rio: Rio Pará<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 10485.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_b711712a5254a315b680f0bc26f29da7.setContent(html_fb268f4e55c6337977ddea4ba52e6560);
+        
+
+        circle_marker_d0ae701549d3be696123da0e04b6cd71.bindPopup(popup_b711712a5254a315b680f0bc26f29da7)
+        ;
+
+        
+    
+    
+            circle_marker_d0ae701549d3be696123da0e04b6cd71.bindTooltip(
+                `<div>
+                     LIMOEIRO DO AJURU - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_5e772dbf95acde99adb642bd2b0e3f7f = L.circleMarker(
+                [-1.529, -49.216],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_cf7c0364434a59a3e4dfeeb22532cbdc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1d0d713512905ff84b107259aecc4d52 = $(`<div id="html_1d0d713512905ff84b107259aecc4d52" style="width: 100.0%; height: 100.0%;">         <b>MOCAJUBA - PA</b><br>         Rio: Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 14088.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_cf7c0364434a59a3e4dfeeb22532cbdc.setContent(html_1d0d713512905ff84b107259aecc4d52);
+        
+
+        circle_marker_5e772dbf95acde99adb642bd2b0e3f7f.bindPopup(popup_cf7c0364434a59a3e4dfeeb22532cbdc)
+        ;
+
+        
+    
+    
+            circle_marker_5e772dbf95acde99adb642bd2b0e3f7f.bindTooltip(
+                `<div>
+                     MOCAJUBA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_dc96bd2eab08341e45c85f3eb52cde7c = L.circleMarker(
+                [-2.003, -49.856],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_a6504ae86d5c31266391c5c52cf98879 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_52ebad00fb5965d901a397bd01582a96 = $(`<div id="html_52ebad00fb5965d901a397bd01582a96" style="width: 100.0%; height: 100.0%;">         <b>MUANA - PA</b><br>         Rio: Baía do Marajó / Rio Pará<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 12906.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_a6504ae86d5c31266391c5c52cf98879.setContent(html_52ebad00fb5965d901a397bd01582a96);
+        
+
+        circle_marker_dc96bd2eab08341e45c85f3eb52cde7c.bindPopup(popup_a6504ae86d5c31266391c5c52cf98879)
+        ;
+
+        
+    
+    
+            circle_marker_dc96bd2eab08341e45c85f3eb52cde7c.bindTooltip(
+                `<div>
+                     MUANA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_0565c85fe45d894079c3a9dfaa30b39d = L.circleMarker(
+                [-1.395, -48.871],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_11c31d38e90bbe59497dabff6e11991a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_324d5f500c8319c2d5a4a92db56359dd = $(`<div id="html_324d5f500c8319c2d5a4a92db56359dd" style="width: 100.0%; height: 100.0%;">         <b>OBIDOS - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Atlântico Norte / Amazônica<br>         Média Benef.: 4913.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_11c31d38e90bbe59497dabff6e11991a.setContent(html_324d5f500c8319c2d5a4a92db56359dd);
+        
+
+        circle_marker_0565c85fe45d894079c3a9dfaa30b39d.bindPopup(popup_11c31d38e90bbe59497dabff6e11991a)
+        ;
+
+        
+    
+    
+            circle_marker_0565c85fe45d894079c3a9dfaa30b39d.bindTooltip(
+                `<div>
+                     OBIDOS - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_81a042bd5625db6be17d1ea796ca14bf = L.circleMarker(
+                [-0.757, -48.516],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_f50a0206f8d6f10559ea3a69327477b2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_248e5289cbe1ffb466eaa9af3a95901f = $(`<div id="html_248e5289cbe1ffb466eaa9af3a95901f" style="width: 100.0%; height: 100.0%;">         <b>OEIRAS DO PARA - PA</b><br>         Rio: Rio Tocantins / Rio Pará<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 7423.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_f50a0206f8d6f10559ea3a69327477b2.setContent(html_248e5289cbe1ffb466eaa9af3a95901f);
+        
+
+        circle_marker_81a042bd5625db6be17d1ea796ca14bf.bindPopup(popup_f50a0206f8d6f10559ea3a69327477b2)
+        ;
+
+        
+    
+    
+            circle_marker_81a042bd5625db6be17d1ea796ca14bf.bindTooltip(
+                `<div>
+                     OEIRAS DO PARA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_81d7ee46d99126d2b4aab9a4a401465a = L.circleMarker(
+                [-1.716, -49.53],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_6b65f2b3b8428199937da856c1da8cee = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ed84b49e33e5cf3162aca07c86d710e9 = $(`<div id="html_ed84b49e33e5cf3162aca07c86d710e9" style="width: 100.0%; height: 100.0%;">         <b>PONTA DE PEDRAS - PA</b><br>         Rio: Rio Marajó-Açu / Baía do Marajó<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 10397.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_6b65f2b3b8428199937da856c1da8cee.setContent(html_ed84b49e33e5cf3162aca07c86d710e9);
+        
+
+        circle_marker_81d7ee46d99126d2b4aab9a4a401465a.bindPopup(popup_6b65f2b3b8428199937da856c1da8cee)
+        ;
+
+        
+    
+    
+            circle_marker_81d7ee46d99126d2b4aab9a4a401465a.bindTooltip(
+                `<div>
+                     PONTA DE PEDRAS - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_b8252389cc4c6eb0d127eee1265c8538 = L.circleMarker(
+                [-0.716, -48.523],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_7d3b19ec3b4243a805c1ec557a94c078 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_afecc5e824b97a7c0f0974f1733f9f1f = $(`<div id="html_afecc5e824b97a7c0f0974f1733f9f1f" style="width: 100.0%; height: 100.0%;">         <b>SALVATERRA - PA</b><br>         Rio: Baía do Marajó<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 5557.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_7d3b19ec3b4243a805c1ec557a94c078.setContent(html_afecc5e824b97a7c0f0974f1733f9f1f);
+        
+
+        circle_marker_b8252389cc4c6eb0d127eee1265c8538.bindPopup(popup_7d3b19ec3b4243a805c1ec557a94c078)
+        ;
+
+        
+    
+    
+            circle_marker_b8252389cc4c6eb0d127eee1265c8538.bindTooltip(
+                `<div>
+                     SALVATERRA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_013cbef1c821b97c77e6ac7cb922ae32 = L.circleMarker(
+                [-3.766, -49.672],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_1a1764e031bc49bb935a40d5c588e013 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a92f85e74457917f688f54d1f60924fa = $(`<div id="html_a92f85e74457917f688f54d1f60924fa" style="width: 100.0%; height: 100.0%;">         <b>SANTAREM - PA</b><br>         Rio: Rio Tapajós / Amazonas<br>         Bacia: Atlântico Norte / Amazônica<br>         Média Benef.: 5304.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_1a1764e031bc49bb935a40d5c588e013.setContent(html_a92f85e74457917f688f54d1f60924fa);
+        
+
+        circle_marker_013cbef1c821b97c77e6ac7cb922ae32.bindPopup(popup_1a1764e031bc49bb935a40d5c588e013)
+        ;
+
+        
+    
+    
+            circle_marker_013cbef1c821b97c77e6ac7cb922ae32.bindTooltip(
+                `<div>
+                     SANTAREM - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3705238c6dddf5d918cb0e1bb9acb480 = L.circleMarker(
+                [-8.807, -49.557],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_0445cf1e3186534fd0604123c9f06680 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_849d11eafbbfec15b777fc54f7cea003 = $(`<div id="html_849d11eafbbfec15b777fc54f7cea003" style="width: 100.0%; height: 100.0%;">         <b>SAO SEBASTIAO DA BOA VISTA - PA</b><br>         Rio: Rio Pará<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 11941.3<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_0445cf1e3186534fd0604123c9f06680.setContent(html_849d11eafbbfec15b777fc54f7cea003);
+        
+
+        circle_marker_3705238c6dddf5d918cb0e1bb9acb480.bindPopup(popup_0445cf1e3186534fd0604123c9f06680)
+        ;
+
+        
+    
+    
+            circle_marker_3705238c6dddf5d918cb0e1bb9acb480.bindTooltip(
+                `<div>
+                     SAO SEBASTIAO DA BOA VISTA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_071a0fb90316f22f532aa3d4bc5497b6 = L.circleMarker(
+                [-5.653, -48.123],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_b7d705644e4b074cc9f31a06b14ae290 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1c0039773a3fa8653f37cd6839389c23 = $(`<div id="html_1c0039773a3fa8653f37cd6839389c23" style="width: 100.0%; height: 100.0%;">         <b>SOURE - PA</b><br>         Rio: Rio Paracauari / Baía do Marajó<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 8525.7<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_b7d705644e4b074cc9f31a06b14ae290.setContent(html_1c0039773a3fa8653f37cd6839389c23);
+        
+
+        circle_marker_071a0fb90316f22f532aa3d4bc5497b6.bindPopup(popup_b7d705644e4b074cc9f31a06b14ae290)
+        ;
+
+        
+    
+    
+            circle_marker_071a0fb90316f22f532aa3d4bc5497b6.bindTooltip(
+                `<div>
+                     SOURE - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d175f5de3ea566cfc2b80d602ff73197 = L.circleMarker(
+                [-8.285, -49.247],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_ace296fcb088214e2962c4279bb63c1f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3e55a0aeaa95e2f66fad05680d7d567f = $(`<div id="html_3e55a0aeaa95e2f66fad05680d7d567f" style="width: 100.0%; height: 100.0%;">         <b>TUCURUI - PA</b><br>         Rio: Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 6842.0<br>         Origem: Complementar Defeso         </div>`)[0];
+            popup_ace296fcb088214e2962c4279bb63c1f.setContent(html_3e55a0aeaa95e2f66fad05680d7d567f);
+        
+
+        circle_marker_d175f5de3ea566cfc2b80d602ff73197.bindPopup(popup_ace296fcb088214e2962c4279bb63c1f)
+        ;
+
+        
+    
+    
+            circle_marker_d175f5de3ea566cfc2b80d602ff73197.bindTooltip(
+                `<div>
+                     TUCURUI - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f61eb15e12887d94e3b963fad071b160 = L.circleMarker(
+                [-5.3659, -48.5321],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_ac5785b32dde6a15377a17dc3382971e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ed3a24283bde50fc71bb6d89ce9d9f55 = $(`<div id="html_ed3a24283bde50fc71bb6d89ce9d9f55" style="width: 100.0%; height: 100.0%;">         <b>ARAGUACEMA - TO</b><br>         Rio: Rio Araguaia<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 59.0<br>         Origem: Complementar Defeso - Tocantins-Araguaia         </div>`)[0];
+            popup_ac5785b32dde6a15377a17dc3382971e.setContent(html_ed3a24283bde50fc71bb6d89ce9d9f55);
+        
+
+        circle_marker_f61eb15e12887d94e3b963fad071b160.bindPopup(popup_ac5785b32dde6a15377a17dc3382971e)
+        ;
+
+        
+    
+    
+            circle_marker_f61eb15e12887d94e3b963fad071b160.bindTooltip(
+                `<div>
+                     ARAGUACEMA - TO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_7d3fc637a4302246966f320c8435a467 = L.circleMarker(
+                [-10.184, -48.333],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_3e8ee4d4883a3569cd4e94e0cbcb15fa = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cc1b77487eccce81a2907887d3902237 = $(`<div id="html_cc1b77487eccce81a2907887d3902237" style="width: 100.0%; height: 100.0%;">         <b>ARAGUATINS - TO</b><br>         Rio: Rio Araguaia<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 858.0<br>         Origem: Complementar Defeso - Tocantins-Araguaia         </div>`)[0];
+            popup_3e8ee4d4883a3569cd4e94e0cbcb15fa.setContent(html_cc1b77487eccce81a2907887d3902237);
+        
+
+        circle_marker_7d3fc637a4302246966f320c8435a467.bindPopup(popup_3e8ee4d4883a3569cd4e94e0cbcb15fa)
+        ;
+
+        
+    
+    
+            circle_marker_7d3fc637a4302246966f320c8435a467.bindTooltip(
+                `<div>
+                     ARAGUATINS - TO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_4031fef03b028e6c9b65dd1e0815bbcb = L.circleMarker(
+                [-6.4141, -48.535],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_2431f1d589f0467b8b4b88bd53efc8a2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_82081856c3de72a50b4c7b3effb1097f = $(`<div id="html_82081856c3de72a50b4c7b3effb1097f" style="width: 100.0%; height: 100.0%;">         <b>COUTO MAGALHAES - TO</b><br>         Rio: Rio Araguaia<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 59.0<br>         Origem: Complementar Defeso - Tocantins-Araguaia         </div>`)[0];
+            popup_2431f1d589f0467b8b4b88bd53efc8a2.setContent(html_82081856c3de72a50b4c7b3effb1097f);
+        
+
+        circle_marker_4031fef03b028e6c9b65dd1e0815bbcb.bindPopup(popup_2431f1d589f0467b8b4b88bd53efc8a2)
+        ;
+
+        
+    
+    
+            circle_marker_4031fef03b028e6c9b65dd1e0815bbcb.bindTooltip(
+                `<div>
+                     COUTO MAGALHAES - TO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_9079236984b92a74fad3edea7a602344 = L.circleMarker(
+                [-4.375, -70.031],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_7a766a0d416d24c1d736cdbd835f3c86 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ec5b5587c81c54fa38cb2ab5c3aeed8a = $(`<div id="html_ec5b5587c81c54fa38cb2ab5c3aeed8a" style="width: 100.0%; height: 100.0%;">         <b>ESPERANTINA - TO</b><br>         Rio: Rio Araguaia / Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 448.3<br>         Origem: Complementar Defeso - Tocantins-Araguaia         </div>`)[0];
+            popup_7a766a0d416d24c1d736cdbd835f3c86.setContent(html_ec5b5587c81c54fa38cb2ab5c3aeed8a);
+        
+
+        circle_marker_9079236984b92a74fad3edea7a602344.bindPopup(popup_7a766a0d416d24c1d736cdbd835f3c86)
+        ;
+
+        
+    
+    
+            circle_marker_9079236984b92a74fad3edea7a602344.bindTooltip(
+                `<div>
+                     ESPERANTINA - TO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_940c909e70a4947bb2654dd2ed9fa591 = L.circleMarker(
+                [-4.085, -63.141],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_3e766bbfbcafcac0eacefa9cee609ddb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_273fa8d7f5cbe55daf1232caba96dc3f = $(`<div id="html_273fa8d7f5cbe55daf1232caba96dc3f" style="width: 100.0%; height: 100.0%;">         <b>PALMAS - TO</b><br>         Rio: Rio Tocantins<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 176.7<br>         Origem: Complementar Defeso - Tocantins-Araguaia         </div>`)[0];
+            popup_3e766bbfbcafcac0eacefa9cee609ddb.setContent(html_273fa8d7f5cbe55daf1232caba96dc3f);
+        
+
+        circle_marker_940c909e70a4947bb2654dd2ed9fa591.bindPopup(popup_3e766bbfbcafcac0eacefa9cee609ddb)
+        ;
+
+        
+    
+    
+            circle_marker_940c909e70a4947bb2654dd2ed9fa591.bindTooltip(
+                `<div>
+                     PALMAS - TO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_4d7ad41c2dfaa874659364d387ec9a0c = L.circleMarker(
+                [-3.837, -62.057],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_97c5376627ead79b87ba18870dd2617c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6b398efe5d03b2eaf22941a02b25de41 = $(`<div id="html_6b398efe5d03b2eaf22941a02b25de41" style="width: 100.0%; height: 100.0%;">         <b>XAMBIOA - TO</b><br>         Rio: Rio Araguaia<br>         Bacia: Bacia Tocantins-Araguaia<br>         Média Benef.: 110.0<br>         Origem: Complementar Defeso - Tocantins-Araguaia         </div>`)[0];
+            popup_97c5376627ead79b87ba18870dd2617c.setContent(html_6b398efe5d03b2eaf22941a02b25de41);
+        
+
+        circle_marker_4d7ad41c2dfaa874659364d387ec9a0c.bindPopup(popup_97c5376627ead79b87ba18870dd2617c)
+        ;
+
+        
+    
+    
+            circle_marker_4d7ad41c2dfaa874659364d387ec9a0c.bindTooltip(
+                `<div>
+                     XAMBIOA - TO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_649203546133b42f2dd48d9e5f17baf1 = L.circleMarker(
+                [-2.513, -66.092],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_da8b7212a7acbe2d658acb30b124d57a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3f289af30ba3de98e50f4515f6b66e3c = $(`<div id="html_3f289af30ba3de98e50f4515f6b66e3c" style="width: 100.0%; height: 100.0%;">         <b>BENJAMIN CONSTANT - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 2033.7<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_da8b7212a7acbe2d658acb30b124d57a.setContent(html_3f289af30ba3de98e50f4515f6b66e3c);
+        
+
+        circle_marker_649203546133b42f2dd48d9e5f17baf1.bindPopup(popup_da8b7212a7acbe2d658acb30b124d57a)
+        ;
+
+        
+    
+    
+            circle_marker_649203546133b42f2dd48d9e5f17baf1.bindTooltip(
+                `<div>
+                     BENJAMIN CONSTANT - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ce7e47d3d086f8ec011b22d7076f5954 = L.circleMarker(
+                [-3.143, -58.444],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_c339f671681d26a5bcce1ba84bdae732 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a3d1a5ae2678f1720bbcd88afdf717fe = $(`<div id="html_a3d1a5ae2678f1720bbcd88afdf717fe" style="width: 100.0%; height: 100.0%;">         <b>COARI - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 2076.3<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_c339f671681d26a5bcce1ba84bdae732.setContent(html_a3d1a5ae2678f1720bbcd88afdf717fe);
+        
+
+        circle_marker_ce7e47d3d086f8ec011b22d7076f5954.bindPopup(popup_c339f671681d26a5bcce1ba84bdae732)
+        ;
+
+        
+    
+    
+            circle_marker_ce7e47d3d086f8ec011b22d7076f5954.bindTooltip(
+                `<div>
+                     COARI - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_8eb7096511989f9913903530cdbd66c0 = L.circleMarker(
+                [-2.747, -66.772],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_5708792080314741b29da78308becf45 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f006a2c6675f8703b8003d68d9a432e9 = $(`<div id="html_f006a2c6675f8703b8003d68d9a432e9" style="width: 100.0%; height: 100.0%;">         <b>CODAJÁS - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_5708792080314741b29da78308becf45.setContent(html_f006a2c6675f8703b8003d68d9a432e9);
+        
+
+        circle_marker_8eb7096511989f9913903530cdbd66c0.bindPopup(popup_5708792080314741b29da78308becf45)
+        ;
+
+        
+    
+    
+            circle_marker_8eb7096511989f9913903530cdbd66c0.bindTooltip(
+                `<div>
+                     CODAJÁS - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_02f4b353601173b8b32b807ee5c90ea4 = L.circleMarker(
+                [-3.3, -60.62],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_c38c33ff1e0a78b2205b0f482bffd666 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8c39df47faa66d0f634abb5d9ce82408 = $(`<div id="html_8c39df47faa66d0f634abb5d9ce82408" style="width: 100.0%; height: 100.0%;">         <b>FONTE BOA - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 2634.7<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_c38c33ff1e0a78b2205b0f482bffd666.setContent(html_8c39df47faa66d0f634abb5d9ce82408);
+        
+
+        circle_marker_02f4b353601173b8b32b807ee5c90ea4.bindPopup(popup_c38c33ff1e0a78b2205b0f482bffd666)
+        ;
+
+        
+    
+    
+            circle_marker_02f4b353601173b8b32b807ee5c90ea4.bindTooltip(
+                `<div>
+                     FONTE BOA - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_3a10ad4c860ac3591313dd45a9d26de2 = L.circleMarker(
+                [-3.119, -60.021],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_d86aa49d757358b976548b86ebb1ebd1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c95d26316d1bee661709e12b6fa7c24d = $(`<div id="html_c95d26316d1bee661709e12b6fa7c24d" style="width: 100.0%; height: 100.0%;">         <b>ITACOATIARA - AM</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 3872.7<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_d86aa49d757358b976548b86ebb1ebd1.setContent(html_c95d26316d1bee661709e12b6fa7c24d);
+        
+
+        circle_marker_3a10ad4c860ac3591313dd45a9d26de2.bindPopup(popup_d86aa49d757358b976548b86ebb1ebd1)
+        ;
+
+        
+    
+    
+            circle_marker_3a10ad4c860ac3591313dd45a9d26de2.bindTooltip(
+                `<div>
+                     ITACOATIARA - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_cddae759faf4f5d967987c453df458da = L.circleMarker(
+                [-1.853, -65.573],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_ec63face5d7d6d62fe54c30a7166de26 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c97a68eab885eb682a82f36ef7582f8a = $(`<div id="html_c97a68eab885eb682a82f36ef7582f8a" style="width: 100.0%; height: 100.0%;">         <b>JUTAÍ - AM</b><br>         Rio: Rio Jutaí<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_ec63face5d7d6d62fe54c30a7166de26.setContent(html_c97a68eab885eb682a82f36ef7582f8a);
+        
+
+        circle_marker_cddae759faf4f5d967987c453df458da.bindPopup(popup_ec63face5d7d6d62fe54c30a7166de26)
+        ;
+
+        
+    
+    
+            circle_marker_cddae759faf4f5d967987c453df458da.bindTooltip(
+                `<div>
+                     JUTAÍ - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_b92df9169affd46a4660fc2a41a9465f = L.circleMarker(
+                [-2.628, -56.736],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_d983e760f833e439d78a54fea52a2417 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9d2042d87fc2a109ed36bb3f2154a182 = $(`<div id="html_9d2042d87fc2a109ed36bb3f2154a182" style="width: 100.0%; height: 100.0%;">         <b>MANACAPURU - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 6818.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_d983e760f833e439d78a54fea52a2417.setContent(html_9d2042d87fc2a109ed36bb3f2154a182);
+        
+
+        circle_marker_b92df9169affd46a4660fc2a41a9465f.bindPopup(popup_d983e760f833e439d78a54fea52a2417)
+        ;
+
+        
+    
+    
+            circle_marker_b92df9169affd46a4660fc2a41a9465f.bindTooltip(
+                `<div>
+                     MANACAPURU - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_7f9057f2adf504874478b8fa13dbb831 = L.circleMarker(
+                [-3.102, -67.94],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_c64da0d314e03f985faff96a8062d44f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_499a63b23dfdd5e754686c8617b6b3f6 = $(`<div id="html_499a63b23dfdd5e754686c8617b6b3f6" style="width: 100.0%; height: 100.0%;">         <b>MANAUS - AM</b><br>         Rio: Rio Negro / Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 2154.3<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_c64da0d314e03f985faff96a8062d44f.setContent(html_499a63b23dfdd5e754686c8617b6b3f6);
+        
+
+        circle_marker_7f9057f2adf504874478b8fa13dbb831.bindPopup(popup_c64da0d314e03f985faff96a8062d44f)
+        ;
+
+        
+    
+    
+            circle_marker_7f9057f2adf504874478b8fa13dbb831.bindTooltip(
+                `<div>
+                     MANAUS - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_fe732ee3d0976aef135d8f3f1694bccb = L.circleMarker(
+                [-4.252, -69.938],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_14ced0b41239fa15323a789163a2d441 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7d30ace235ae5359ed91b35eb5ccb347 = $(`<div id="html_7d30ace235ae5359ed91b35eb5ccb347" style="width: 100.0%; height: 100.0%;">         <b>MARAÃ - AM</b><br>         Rio: Rio Japurá<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_14ced0b41239fa15323a789163a2d441.setContent(html_7d30ace235ae5359ed91b35eb5ccb347);
+        
+
+        circle_marker_fe732ee3d0976aef135d8f3f1694bccb.bindPopup(popup_14ced0b41239fa15323a789163a2d441)
+        ;
+
+        
+    
+    
+            circle_marker_fe732ee3d0976aef135d8f3f1694bccb.bindTooltip(
+                `<div>
+                     MARAÃ - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_f87cad35ccc914524f1ab565cb7e05ac = L.circleMarker(
+                [-3.354, -64.711],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_5efd03cbf747fa2421da19028d9ff495 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b870ca00e7960aa26bd322455883791f = $(`<div id="html_b870ca00e7960aa26bd322455883791f" style="width: 100.0%; height: 100.0%;">         <b>PARINTINS - AM</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 1234.3<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_5efd03cbf747fa2421da19028d9ff495.setContent(html_b870ca00e7960aa26bd322455883791f);
+        
+
+        circle_marker_f87cad35ccc914524f1ab565cb7e05ac.bindPopup(popup_5efd03cbf747fa2421da19028d9ff495)
+        ;
+
+        
+    
+    
+            circle_marker_f87cad35ccc914524f1ab565cb7e05ac.bindTooltip(
+                `<div>
+                     PARINTINS - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_ddf26f6d5ff16d1bf3c8d49dfa1bf03f = L.circleMarker(
+                [-2.873, -67.802],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_d22bfa5c80229ebfa87f9811e858c470 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_56eecbc26d7d315e43a1b3039caa6c20 = $(`<div id="html_56eecbc26d7d315e43a1b3039caa6c20" style="width: 100.0%; height: 100.0%;">         <b>SANTO ANTÔNIO DO IÇÁ - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_d22bfa5c80229ebfa87f9811e858c470.setContent(html_56eecbc26d7d315e43a1b3039caa6c20);
+        
+
+        circle_marker_ddf26f6d5ff16d1bf3c8d49dfa1bf03f.bindPopup(popup_d22bfa5c80229ebfa87f9811e858c470)
+        ;
+
+        
+    
+    
+            circle_marker_ddf26f6d5ff16d1bf3c8d49dfa1bf03f.bindTooltip(
+                `<div>
+                     SANTO ANTÔNIO DO IÇÁ - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_d145ae1968b019b06fa7d345bdaea378 = L.circleMarker(
+                [-2.99, -65.109],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_4db8e3b5bad5c692dc670f7d0ce622b5 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1ffdef48142c73daafcff6c43d53f13a = $(`<div id="html_1ffdef48142c73daafcff6c43d53f13a" style="width: 100.0%; height: 100.0%;">         <b>TABATINGA - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 929.3<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_4db8e3b5bad5c692dc670f7d0ce622b5.setContent(html_1ffdef48142c73daafcff6c43d53f13a);
+        
+
+        circle_marker_d145ae1968b019b06fa7d345bdaea378.bindPopup(popup_4db8e3b5bad5c692dc670f7d0ce622b5)
+        ;
+
+        
+    
+    
+            circle_marker_d145ae1968b019b06fa7d345bdaea378.bindTooltip(
+                `<div>
+                     TABATINGA - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_4fe1783d6f1b5f59f9f8ed9393a492b7 = L.circleMarker(
+                [-1.523, -52.581],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_af5fe36aa0f3d6ebf2e3b44c4c45d160 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f7e1d135864232e7239fc9bc0791ac8d = $(`<div id="html_f7e1d135864232e7239fc9bc0791ac8d" style="width: 100.0%; height: 100.0%;">         <b>TEFÉ - AM</b><br>         Rio: Rio Solimões / Lago Tefé<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_af5fe36aa0f3d6ebf2e3b44c4c45d160.setContent(html_f7e1d135864232e7239fc9bc0791ac8d);
+        
+
+        circle_marker_4fe1783d6f1b5f59f9f8ed9393a492b7.bindPopup(popup_af5fe36aa0f3d6ebf2e3b44c4c45d160)
+        ;
+
+        
+    
+    
+            circle_marker_4fe1783d6f1b5f59f9f8ed9393a492b7.bindTooltip(
+                `<div>
+                     TEFÉ - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_7250a743c64e5fc0363c056cc352528c = L.circleMarker(
+                [-1.455, -48.504],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_6ada3e1d6f8832753a61a2fb176d3cad = L.popup({"maxWidth": "100%"});
+
+        
+            var html_19b6f0ff06152b20e0c05f339fd36a2f = $(`<div id="html_19b6f0ff06152b20e0c05f339fd36a2f" style="width: 100.0%; height: 100.0%;">         <b>TONANTINS - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 260.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_6ada3e1d6f8832753a61a2fb176d3cad.setContent(html_19b6f0ff06152b20e0c05f339fd36a2f);
+        
+
+        circle_marker_7250a743c64e5fc0363c056cc352528c.bindPopup(popup_6ada3e1d6f8832753a61a2fb176d3cad)
+        ;
+
+        
+    
+    
+            circle_marker_7250a743c64e5fc0363c056cc352528c.bindTooltip(
+                `<div>
+                     TONANTINS - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_6cf3591c84b08a1cf68f091e64c40461 = L.circleMarker(
+                [-1.406, -51.642],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_7936f7263ae13299eecfea793155caa7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1b8f2e3069b3165cd86538cea1471dda = $(`<div id="html_1b8f2e3069b3165cd86538cea1471dda" style="width: 100.0%; height: 100.0%;">         <b>UARINI - AM</b><br>         Rio: Rio Solimões<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 361.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_7936f7263ae13299eecfea793155caa7.setContent(html_1b8f2e3069b3165cd86538cea1471dda);
+        
+
+        circle_marker_6cf3591c84b08a1cf68f091e64c40461.bindPopup(popup_7936f7263ae13299eecfea793155caa7)
+        ;
+
+        
+    
+    
+            circle_marker_6cf3591c84b08a1cf68f091e64c40461.bindTooltip(
+                `<div>
+                     UARINI - AM
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_86ec70645d131085f6fbdfb3a37241d0 = L.circleMarker(
+                [-2.001, -54.081],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_f08023469f11d28f9ce8f37ef047046d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4a6bbfc3dec29b340e1e47799a823bff = $(`<div id="html_4a6bbfc3dec29b340e1e47799a823bff" style="width: 100.0%; height: 100.0%;">         <b>ALMEIRIM - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 2341.7<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_f08023469f11d28f9ce8f37ef047046d.setContent(html_4a6bbfc3dec29b340e1e47799a823bff);
+        
+
+        circle_marker_86ec70645d131085f6fbdfb3a37241d0.bindPopup(popup_f08023469f11d28f9ce8f37ef047046d)
+        ;
+
+        
+    
+    
+            circle_marker_86ec70645d131085f6fbdfb3a37241d0.bindTooltip(
+                `<div>
+                     ALMEIRIM - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_af95a514a888970b3019175fefdd8af9 = L.circleMarker(
+                [-1.798, -53.477],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_9cb279ffc07bad2907c56f3084a47fa7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c1a5473d70ffd8df23bbd426da2d8df1 = $(`<div id="html_c1a5473d70ffd8df23bbd426da2d8df1" style="width: 100.0%; height: 100.0%;">         <b>BELÉM - PA</b><br>         Rio: Baía do Guajará / Estuário Amazônico<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_9cb279ffc07bad2907c56f3084a47fa7.setContent(html_c1a5473d70ffd8df23bbd426da2d8df1);
+        
+
+        circle_marker_af95a514a888970b3019175fefdd8af9.bindPopup(popup_9cb279ffc07bad2907c56f3084a47fa7)
+        ;
+
+        
+    
+    
+            circle_marker_af95a514a888970b3019175fefdd8af9.bindTooltip(
+                `<div>
+                     BELÉM - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_852c64e48d568498833cc013042bd334 = L.circleMarker(
+                [-2.438, -54.699],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_31ac0f78998f11c9e07912ac2802ba16 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b1e9c359d2b60ae5ba7f02e09c3371d2 = $(`<div id="html_b1e9c359d2b60ae5ba7f02e09c3371d2" style="width: 100.0%; height: 100.0%;">         <b>GURUPÁ - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_31ac0f78998f11c9e07912ac2802ba16.setContent(html_b1e9c359d2b60ae5ba7f02e09c3371d2);
+        
+
+        circle_marker_852c64e48d568498833cc013042bd334.bindPopup(popup_31ac0f78998f11c9e07912ac2802ba16)
+        ;
+
+        
+    
+    
+            circle_marker_852c64e48d568498833cc013042bd334.bindTooltip(
+                `<div>
+                     GURUPÁ - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_03c067982fc6a2593c772ac44325829c = L.circleMarker(
+                [-1.908, -55.517],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_4f991fd0984fa4f5535f198b57b7c308 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b2a6f154548466b91536e059140fa87e = $(`<div id="html_b2a6f154548466b91536e059140fa87e" style="width: 100.0%; height: 100.0%;">         <b>MONTE ALEGRE - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 6426.3<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_4f991fd0984fa4f5535f198b57b7c308.setContent(html_b2a6f154548466b91536e059140fa87e);
+        
+
+        circle_marker_03c067982fc6a2593c772ac44325829c.bindPopup(popup_4f991fd0984fa4f5535f198b57b7c308)
+        ;
+
+        
+    
+    
+            circle_marker_03c067982fc6a2593c772ac44325829c.bindTooltip(
+                `<div>
+                     MONTE ALEGRE - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_1621a63985845114884c8836ef8d03d4 = L.circleMarker(
+                [-1.798, -53.477],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_d4fb52e0bb7376df5c8007ea531e44eb = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2c41215eb970f874e40028c9cb87ce33 = $(`<div id="html_2c41215eb970f874e40028c9cb87ce33" style="width: 100.0%; height: 100.0%;">         <b>PRAINHA - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 4426.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_d4fb52e0bb7376df5c8007ea531e44eb.setContent(html_2c41215eb970f874e40028c9cb87ce33);
+        
+
+        circle_marker_1621a63985845114884c8836ef8d03d4.bindPopup(popup_d4fb52e0bb7376df5c8007ea531e44eb)
+        ;
+
+        
+    
+    
+            circle_marker_1621a63985845114884c8836ef8d03d4.bindTooltip(
+                `<div>
+                     PRAINHA - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_56f17c95125656c5c784b259f563e552 = L.circleMarker(
+                [-2.438, -54.699],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_9a6a30a686c7c4f0d503034731858403 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2575660c04e1c00b2a69eed2298fc02a = $(`<div id="html_2575660c04e1c00b2a69eed2298fc02a" style="width: 100.0%; height: 100.0%;">         <b>SANTARÉM - PA</b><br>         Rio: Rio Tapajós / Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_9a6a30a686c7c4f0d503034731858403.setContent(html_2575660c04e1c00b2a69eed2298fc02a);
+        
+
+        circle_marker_56f17c95125656c5c784b259f563e552.bindPopup(popup_9a6a30a686c7c4f0d503034731858403)
+        ;
+
+        
+    
+    
+            circle_marker_56f17c95125656c5c784b259f563e552.bindTooltip(
+                `<div>
+                     SANTARÉM - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_99d6d364ba827446b1ce52ed17422f42 = L.circleMarker(
+                [-1.908, -55.517],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_be4c09646f6a1449c5b587ec2b5ad4e8 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bbdcc63269b5de82640029005fcbcba1 = $(`<div id="html_bbdcc63269b5de82640029005fcbcba1" style="width: 100.0%; height: 100.0%;">         <b>ÓBIDOS - PA</b><br>         Rio: Rio Amazonas<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 0.0<br>         Origem: PROVÁRZEA         </div>`)[0];
+            popup_be4c09646f6a1449c5b587ec2b5ad4e8.setContent(html_bbdcc63269b5de82640029005fcbcba1);
+        
+
+        circle_marker_99d6d364ba827446b1ce52ed17422f42.bindPopup(popup_be4c09646f6a1449c5b587ec2b5ad4e8)
+        ;
+
+        
+    
+    
+            circle_marker_99d6d364ba827446b1ce52ed17422f42.bindTooltip(
+                `<div>
+                     ÓBIDOS - PA
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_4a29c7709b98c9322a52e63b49de4195 = L.circleMarker(
+                [-8.7608, -63.8999],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_ebe95cb28bf9a1f1f762e7673a113eea = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ed8a0139e240f4494288b714a0bccb6e = $(`<div id="html_ed8a0139e240f4494288b714a0bccb6e" style="width: 100.0%; height: 100.0%;">         <b>PORTO VELHO - RO</b><br>         Rio: Rio Madeira<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 8935.0<br>         Origem: Histórico de dados         </div>`)[0];
+            popup_ebe95cb28bf9a1f1f762e7673a113eea.setContent(html_ed8a0139e240f4494288b714a0bccb6e);
+        
+
+        circle_marker_4a29c7709b98c9322a52e63b49de4195.bindPopup(popup_ebe95cb28bf9a1f1f762e7673a113eea)
+        ;
+
+        
+    
+    
+            circle_marker_4a29c7709b98c9322a52e63b49de4195.bindTooltip(
+                `<div>
+                     PORTO VELHO - RO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var circle_marker_be255b77b2434df728063841ae96a7a2 = L.circleMarker(
+                [-10.7889, -65.3292],
+                {"bubblingMouseEvents": true, "color": "darkred", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "darkred", "fillOpacity": 0.85, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_c62c8b26fd3908f7fce54d3673ac359a);
+        
+    
+        var popup_4f694c4d795034f5bb4d809e793ae0cc = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4e8f16e1ab881109d69ace98701c6638 = $(`<div id="html_4e8f16e1ab881109d69ace98701c6638" style="width: 100.0%; height: 100.0%;">         <b>GUAJARÁ-MIRIM - RO</b><br>         Rio: Rio Mamoré<br>         Bacia: Bacia Amazônica<br>         Média Benef.: 306.0<br>         Origem: Histórico de dados         </div>`)[0];
+            popup_4f694c4d795034f5bb4d809e793ae0cc.setContent(html_4e8f16e1ab881109d69ace98701c6638);
+        
+
+        circle_marker_be255b77b2434df728063841ae96a7a2.bindPopup(popup_4f694c4d795034f5bb4d809e793ae0cc)
+        ;
+
+        
+    
+    
+            circle_marker_be255b77b2434df728063841ae96a7a2.bindTooltip(
+                `<div>
+                     GUAJARÁ-MIRIM - RO
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
